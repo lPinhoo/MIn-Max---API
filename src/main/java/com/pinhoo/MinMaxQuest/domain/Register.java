@@ -3,9 +3,9 @@ package com.pinhoo.MinMaxQuest.domain;
 import jakarta.persistence.*;
 import java.util.UUID;
 
-@Table(name = "registration")
+@Table(name = "register")
 @Entity
-public class Registration {
+public class Register {
     @Id
     @GeneratedValue
     private UUID id;

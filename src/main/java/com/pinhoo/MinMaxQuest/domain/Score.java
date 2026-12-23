@@ -14,8 +14,8 @@ public class Score {
     int nr_score;
 
     @ManyToOne
-    @JoinColumn(name = "registration_id")
-    private Registration registration;
+    @JoinColumn(name = "register")
+    private Register register;
 
     @ManyToOne
     @JoinColumn(name = "task_id")

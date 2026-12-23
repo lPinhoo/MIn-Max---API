@@ -14,7 +14,7 @@ public class Absense {
     private int nr_hours;
 
     @ManyToOne
-    @JoinColumn(name = "registration_id")
-    private Registration registration;
+    @JoinColumn(name = "register_id")
+    private Register register;
 
 }
