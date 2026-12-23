@@ -1,17 +1,32 @@
 package com.pinhoo.MinMaxQuest.domain;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+
+import java.util.UUID;
+
+@Table(name = "user")
+@Entity
 public class User {
-    private String name;
+    @Id
+    @GeneratedValue
+    private UUID id;
+
+    private String nm_user;
     private String email;
 
+
+
     public User(String name, String email){
-        this.name = name;
+        this.nm_user = name;
         this.email = email;
     }
 
     //Getters
     public String getName() {
-        return name;
+        return nm_user;
     }
 
     public String getEmail() {
@@ -21,7 +36,7 @@ public class User {
     //Setters
 
     public void setName(String name) {
-        this.name = name;
+        this.nm_user = name;
     }
 
     public void setEmail(String email) {

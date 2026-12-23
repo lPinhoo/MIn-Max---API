@@ -22,4 +22,9 @@ public class userController {
         return userService.createUser(body);
     }
 
+    @PostMapping("/{id}")
+    public String UserPostById(@PathVariable("id") String id, @RequestBody User body){
+        return userService.createUser(body) + id;
+    }
+
 }
