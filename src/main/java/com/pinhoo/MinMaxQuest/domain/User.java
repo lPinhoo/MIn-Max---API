@@ -7,7 +7,7 @@ import jakarta.persistence.Table;
 
 import java.util.UUID;
 
-@Table(name = "user")
+@Table(name = "users")
 @Entity
 public class User {
     @Id
@@ -16,7 +16,7 @@ public class User {
 
     private String nm_user;
     private String email;
-
+    private Boolean fl_active;
 
 
     public User(String name, String email){

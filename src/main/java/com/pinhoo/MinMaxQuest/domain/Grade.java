@@ -4,14 +4,14 @@ import jakarta.persistence.*;
 
 import java.util.UUID;
 
-@Table(name = "score")
+@Table(name = "grades")
 @Entity
-public class Score {
+public class Grade {
     @Id
     @GeneratedValue
     private UUID id;
 
-    int nr_score;
+    float nr_grade;
 
     @ManyToOne
     @JoinColumn(name = "register")

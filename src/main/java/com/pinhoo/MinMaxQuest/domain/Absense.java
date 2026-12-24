@@ -4,7 +4,7 @@ import jakarta.persistence.*;
 
 import java.util.UUID;
 
-@Table(name = "absense")
+@Table(name = "absences")
 @Entity
 public class Absense {
     @Id

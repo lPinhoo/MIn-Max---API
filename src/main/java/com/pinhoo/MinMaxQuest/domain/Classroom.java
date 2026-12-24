@@ -4,7 +4,7 @@ import jakarta.persistence.*;
 
 import java.util.UUID;
 
-@Table(name = "classroom")
+@Table(name = "classrooms")
 @Entity
 public class Classroom {
     @Id
@@ -12,11 +12,11 @@ public class Classroom {
     private UUID id;
 
     private String nm_course;
-    private String nm_title;
+    private String title;
     private String txt_description;
-    private String imgUrl;
+    private String img_url;
 
     @ManyToOne
-    @JoinColumn(name = "user_id")
-    private User admin;
+    @JoinColumn(name = "creator_id")
+    private User creator;
 }

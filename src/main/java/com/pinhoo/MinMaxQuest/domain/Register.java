@@ -3,17 +3,16 @@ package com.pinhoo.MinMaxQuest.domain;
 import jakarta.persistence.*;
 import java.util.UUID;
 
-@Table(name = "register")
+@Table(name = "registers")
 @Entity
 public class Register {
     @Id
     @GeneratedValue
     private UUID id;
 
-    private String nm_title;
-    private String txt_description;
-    private String img_url;
-    private String nm_role;
+    @ManyToOne
+    @JoinColumn(name = "role_id")
+    private Role role;
 
     @ManyToOne
     @JoinColumn(name = "user_id")
